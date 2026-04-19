@@ -1,0 +1,5 @@
+﻿{
+  "BaseUrl": "",
+  "Browser": "Chrome",
+  "WaitSeconds": 5
+}
